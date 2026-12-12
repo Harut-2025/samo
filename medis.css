@@ -1,0 +1,300 @@
+@media only screen and (max-width:800px) {
+    .l {
+        display: none;
+    }
+
+}
+
+@media only screen and (max-width:500px) {
+    .i {
+        display: none;
+    }
+
+}
+
+@media only screen and (max-width:900px) {
+    .q {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+@media only screen and (max-width:650px) {
+    .o {
+        font-size: 45px;
+    }
+}
+
+
+@media only screen and (max-width:460px) {
+    .o {
+        font-size: 35px;
+    }
+
+    .nnn {
+        font-size: 12px;
+    }
+
+}
+
+@media only screen and (max-width:360px) {
+
+
+    .o {
+        font-size: 30px;
+    }
+
+}
+
+@media only screen and (max-width:1200px) {
+    .j {
+
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+    }
+
+
+
+}
+
+@media only screen and (max-width:670px) {
+    .opo {
+        flex-direction: column;
+
+
+    }
+
+}
+
+@media only screen and (max-width:1200px) {
+    .dur {
+        width: 500px;
+        height: 450px;
+    }
+
+
+}
+
+@media only screen and (max-width:960px) {
+    .dur {
+        width: 400px;
+        height: 350px;
+    }
+
+
+}
+
+.dat {
+    flex-direction: column;
+
+
+}
+
+.love {
+    text-align: center;
+
+}
+@media only screen and (max-width:410px) {
+    .dur{
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+@media only screen and (max-width:1200px) {
+    .mmm {
+        width: 500px;
+    }
+
+    .car {
+        width: 500px;
+    }
+
+    .cad {
+        width: 500px;
+    }
+
+    .uyt {
+        width: 500px;
+    }
+
+    .mama {
+        margin-left: 230px;
+    }
+}
+
+@media only screen and (max-width:1060px) {
+    .mmm {
+        width: 450px;
+    }
+
+    .car {
+        width: 450px;
+    }
+
+    .cad {
+        width: 450px;
+    }
+
+    .uyt {
+        width: 450px;
+    }
+
+    .mama {
+        margin-left: 170px;
+    }
+}
+
+
+@media only screen and (max-width:960px) {
+    .mmm {
+        width: 400px;
+    }
+
+    .car {
+        width: 400px;
+    }
+
+    .cad {
+        width: 400px;
+    }
+
+    .uyt {
+        width: 400px;
+    }
+
+    .mama {
+        margin-left: 110px;
+    }
+}
+
+
+@media only screen and (max-width:870px) {
+    .kkkkkk {
+        flex-direction: column;
+    }
+
+    .huh {
+        flex-direction: column;
+    }
+
+    .mama {
+        margin: 0;
+    }
+
+    .mamaa {
+        margin: 0;
+    }
+
+    .mmm {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .car {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cad {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .uyt {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+
+}
+
+@media only screen and (max-width:440px) {
+    .mmm {
+        width: 290px;
+    }
+
+    .car {
+        width: 290px;
+    }
+
+    .cad {
+        width: 290px;
+    }
+
+    .uyt {
+        width: 290px;
+    }
+
+
+}
+
+@media only screen and (max-width:1000px) {
+
+    .public{
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media only screen and (max-width:870px) {
+
+    .ttt{
+        flex-direction: column;
+    }
+}
+
+
+@media only screen and (max-width:350px) {
+
+    .public{
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+@media only screen and (max-width:800px) {
+.lllooo{
+    font-size: 35px;
+}
+}
+
+@media only screen and (max-width:600px) {
+.null{
+    flex-direction: column;
+    gap: 20px;
+}
+}
+
+
+@media only screen and (max-width:440px) {
+.lllooo{
+    font-size: 25px;
+}
+}
+
+@media only screen and (max-width:320px) {
+.lllooo{
+    font-size: 20px;
+}
+}
+
+@media only screen and (max-width:1000px) {
+.nerqev2{
+flex-direction: column;
+text-align: center;
+}
+}
